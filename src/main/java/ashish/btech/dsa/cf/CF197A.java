@@ -8,7 +8,7 @@ public class CF197A {
             int t = sc.nextInt();
             int[] passCounts = new int[t];
             for (int i = 0; i < t; i++) {
-                int n = sc.nextInt();
+                sc.nextInt();
                 sc.nextLine();
                 String typedPass = sc.nextLine();
                 char prev = '\u0000';
